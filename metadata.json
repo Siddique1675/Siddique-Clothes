@@ -1,0 +1,6 @@
+{
+  "name": "Siddique Clothes",
+  "description": "Stylish Female Clothes online boutique crafted from soft Supima Cotton. Features interactive shop, category filters, wishlist, cart, and membership discounts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
